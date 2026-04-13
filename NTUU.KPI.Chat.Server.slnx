@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="NTUU.KPI.Chat.Contracts/NTUU.KPI.Chat.Contracts.csproj" />
+  <Project Path="NTUU.KPI.Chat.Server.Application/NTUU.KPI.Chat.Server.Application.csproj" />
+  <Project Path="NTUU.KPI.Chat.Server.Orleans/NTUU.KPI.Chat.Server.Orleans.csproj" />
+  <Project Path="NTUU.KPI.Chat.Server/NTUU.KPI.Chat.Server.Host.csproj" />
+</Solution>

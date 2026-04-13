@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+	<PackageReference Include="Microsoft.Orleans.Clustering.Consul" Version="10.0.1" />
+	<PackageReference Include="Microsoft.Orleans.Persistence.AdoNet" Version="10.0.1" />
+	<PackageReference Include="Microsoft.Orleans.Persistence.Memory" Version="10.0.1" />
+	<PackageReference Include="Microsoft.Orleans.Serialization" Version="10.0.1" />
+	<PackageReference Include="Npgsql" Version="10.0.1" />
+
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NTUU.KPI.Chat.Contracts\NTUU.KPI.Chat.Contracts.csproj" />
+    <ProjectReference Include="..\NTUU.KPI.Chat.Server.Application\NTUU.KPI.Chat.Server.Application.csproj" />
+    <ProjectReference Include="..\NTUU.KPI.Chat.Server.Orleans\NTUU.KPI.Chat.Server.Orleans.csproj" />
+  </ItemGroup>
+
+</Project>

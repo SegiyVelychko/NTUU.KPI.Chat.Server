@@ -1,0 +1,19 @@
+﻿{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "http": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "applicationUrl": "http://localhost:5290",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ConnectionStrings__Database": "Host=localhost;Port=5432;Database=chatStorage;Username=root;Password=root",
+        "Consul__Address": "http://localhost:8500",
+        "Consul__AclToken": "null",
+        "Orleans__ClusterId": "chat-cluster",
+        "Orleans__ServiceId": "chat-service"
+      }
+    }
+  }
+}
